@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env
+# Claude 앱 로컬 실행 설정 (PC 경로 포함)
+.claude/
+# 디자인 플러그인 캐시
+.impeccable/

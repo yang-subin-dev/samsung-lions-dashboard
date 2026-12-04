@@ -1,0 +1,17 @@
+{
+  "name": "lions-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "야구 선수 기록 조회 대시보드 (React + Express + SQLite)",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "setup": "npm install && npm install --prefix client",
+    "dev:server": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm install --prefix client --include=dev && npm run build --prefix client",
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test server/server.test.js"
+  },
+  "dependencies": { "express": "^4.21.2" }
+}
